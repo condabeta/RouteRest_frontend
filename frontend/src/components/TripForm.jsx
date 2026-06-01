@@ -1,30 +1,6 @@
 import { useState } from "react";
 import LocationInput from "./LocationInput";
 
-const EXAMPLES = [
-  {
-    label: "LA → Phoenix → Dallas",
-    current_location: "Los Angeles, California",
-    pickup_location: "Phoenix, Arizona",
-    dropoff_location: "Dallas, Texas",
-    current_cycle_used: "8",
-  },
-  {
-    label: "Chicago → Indy → Atlanta",
-    current_location: "Chicago, Illinois",
-    pickup_location: "Indianapolis, Indiana",
-    dropoff_location: "Atlanta, Georgia",
-    current_cycle_used: "20",
-  },
-  {
-    label: "Seattle → Portland → Denver",
-    current_location: "Seattle, Washington",
-    pickup_location: "Portland, Oregon",
-    dropoff_location: "Denver, Colorado",
-    current_cycle_used: "45",
-  },
-];
-
 export default function TripForm({ onSubmit, loading }) {
   const [form, setForm] = useState({
     current_location: "",
@@ -190,22 +166,7 @@ export default function TripForm({ onSubmit, loading }) {
                 </>
               )}
             </span>
-          </button>
-
-          {/* <div className="hero-examples">
-            <span className="ex-label">Try an example:</span>
-            {EXAMPLES.map((ex) => (
-              <button
-                type="button"
-                key={ex.label}
-                className="hero-chip"
-                onClick={() => applyExample(ex)}
-                disabled={loading}
-              >
-                {ex.label}
-              </button>
-            ))}
-          </div> */}
+          </button>          
         </div>
       </div>
     </form>
